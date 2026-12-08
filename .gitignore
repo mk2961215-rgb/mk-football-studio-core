@@ -1,0 +1,8 @@
+private/
+__pycache__/
+*.pyc
+*.sqlite*
+.env
+.env.*
+.venv/
+.DS_Store
